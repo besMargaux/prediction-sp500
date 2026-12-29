@@ -23,10 +23,10 @@ L'étude porte sur les log-rentabilités quotidiennes du S&P 500 modélisées à
 ## Aperçu des visualisations
 
 ### Relations sectorielles
-![Régression linéaire par secteur](reg-lineaires-actions.png)
+![Régression linéaire par secteur](images/reg-lineaires-actions.png)
 
 ### Trajectoire réelle vs prédiction
-![Prévision de la trajectoire du S&P 500](prevision-trajectoire-sp500.png)
+![Prévision de la trajectoire du S&P 500](images/prevision-trajectoire-sp500.png)
 
 ## Structure du dépôt
 * `code-sp500.R` : Script complet de nettoyage, modélisation statistique, tests et graphiques.
